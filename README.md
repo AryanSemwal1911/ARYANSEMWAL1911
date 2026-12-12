@@ -69,7 +69,7 @@ An e-commerce website designed for selling clay charms, combining a playful prod
 | Layer | Technology |
 | --- | --- |
 | Design | Figma |
-| Website | HTML, CSS, JavaScript |
+| Website | Wordpress, Elementor, Magento, Figma |
 | Platform | Web |
 | Deployment | Vercel |
 

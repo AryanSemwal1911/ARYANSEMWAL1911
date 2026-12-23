@@ -129,7 +129,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
       <p><strong>Figma</strong> · Mobile App · <em>In Progress</em></p>
       <p>SideQuest makes discovering nearby experiences easy, turning free time into spontaneous adventures.</p>
       <p align="center">
-        <img src="./images/sidequest.webp" width="100%" alt="SideQuest project" />
+        <img src="./images/sidequest.webp" width="100%" height="190" alt="SideQuest project" />
       </p>
       <p align="center">
         <a href="https://www.figma.com/design/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4540-503&t=bkJisn1E3KUhdqKN-1">View Figma Design</a>
@@ -140,7 +140,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
       <p><strong>Figma</strong> · Beverage App</p>
       <p>An interactive coffee customization experience where users create their perfect brew by choosing cups, coffee, milk and ice.</p>
       <p align="center">
-        <img src="./images/espira.webp" width="100%" alt="Espira Cafe project" />
+        <img src="./images/espira.webp" width="100%" height="190" alt="Espira Cafe project" />
       </p>
       <p align="center">
         <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4357-75&t=zBEKm91vkHDT1Bfb-1">View Prototype</a>
@@ -153,7 +153,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
       <p><strong>Figma</strong> · E-commerce Website</p>
       <p>A modern e-commerce website focused on premium products, clear navigation and a refined shopping journey.</p>
       <p align="center">
-        <img src="./images/alpine.png" width="100%" alt="Alpine project" />
+        <img src="./images/alpine.png" width="100%" height="190" alt="Alpine project" />
       </p>
       <p align="center">
         <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3419-15244&t=x78UUPTCSDtdY6os-1">View Prototype</a>
@@ -164,7 +164,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
       <p><strong>Figma</strong> · Sports App</p>
       <p>A modern Pickleball app for discovering tournaments, following the latest news and exploring matches and results in one place.</p>
       <p align="center">
-        <img src="./images/pickle.webp" width="100%" alt="Pickle Me project" />
+        <img src="./images/pickle.webp" width="100%" height="190" alt="Pickle Me project" />
       </p>
       <p align="center">
         <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3793-3325&t=x78UUPTCSDtdY6os-1">View Prototype</a>

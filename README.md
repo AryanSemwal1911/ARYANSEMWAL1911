@@ -220,19 +220,27 @@ The platform includes product listings, shopping cart functionality, Supabase-po
   />
 </p>
 
-## Connect With Me
+## LET'S CONNECT
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aryan-semval-07275943a/">
+  <a href="https://aryan-uiux-portfolio.vercel.app/">
     <img
-      src="https://img.shields.io/badge/LinkedIn-Aryan%20Semval-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0f172a"
-      alt="LinkedIn"
+      src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-7dd3fc?style=for-the-badge&labelColor=0f172a"
+      alt="Portfolio - Explore My Work"
     />
   </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/aryan-semval-07275943a/">
+    <img
+      src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=7dd3fc"
+      alt="LinkedIn - Let's Connect"
+    />
+  </a>
+  &nbsp;
   <a href="https://github.com/ARYANSemwal1911">
     <img
-      src="https://img.shields.io/badge/GitHub-ARYANSemwal1911-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a"
-      alt="GitHub"
+      src="https://img.shields.io/badge/GITHUB-Explore%20My%20Code-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc"
+      alt="GitHub - Explore My Code"
     />
   </a>
 </p>

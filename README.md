@@ -63,7 +63,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
   
   <a href="https://github.com/ARYANSemwal1911/claycharmhub">
     <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc"
+      src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&cache_seconds=1800"
       width="100%"
       alt="ClayCharm repository"
     />

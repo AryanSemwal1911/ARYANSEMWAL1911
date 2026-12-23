@@ -95,10 +95,10 @@ The platform includes product listings, shopping cart functionality, Supabase-po
     <td>E-commerce Website</td>
   </tr>
   <tr>
-    <td><strong>Design &amp; Tools</strong></td>
-    <td>Figma, WordPress, Elementor, Magento</td>
-    <td><strong>Platform</strong></td>
-    <td>Web</td>
+    <td><strong>Built With</strong></td>
+    <td>HTML, CSS</td>
+    <td><strong>Database</strong></td>
+    <td>Supabase</td>
   </tr>
   <tr>
     <td><strong>Deployment</strong></td>

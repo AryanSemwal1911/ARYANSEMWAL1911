@@ -65,6 +65,15 @@ An e-commerce website designed for selling handmade clay charms, combining an en
       alt="ClayCharm repository"
     />
   </a>
+  **Clay Charm Hub**
+
+Clay Charm Hub is an e-commerce platform designed for discovering and shopping for creative handmade clay charms. The project focuses on delivering a smooth and user-friendly shopping experience, with an intuitive interface, organized product browsing, and a streamlined checkout journey.
+
+The platform includes essential e-commerce features such as product listings, shopping cart, user login, and checkout, bringing the complete shopping experience together in one place.
+
+**Role:** UI/UX Design & Web Development  
+**Category:** E-commerce  
+**Focus:** User Experience, Interface Design, Online Shopping
 </p>
 
 | Detail | Information |

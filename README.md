@@ -177,25 +177,31 @@ The platform includes product listings, shopping cart functionality, Supabase-po
 
 ### Design & Creative
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,canva,illustrator,photoshop" alt="Figma, Canva, Illustrator and Photoshop" />
-  <img src="https://img.shields.io/badge/Magnific_AI-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Magnific AI" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Magnific_AI-7C3AED?style=for-the-badge&logoColor=white" alt="Magnific AI" />
+  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
 </p>
 
 ### Web Design & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,html,css,wordpress,webflow" alt="Visual Studio Code, HTML, CSS, WordPress and Webflow" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white" alt="Webflow" />
   <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
 </p>
 
 ### E-Commerce Platforms
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
   <img src="https://img.shields.io/badge/Magento_%2F_Adobe_Commerce-EE672F?style=for-the-badge&logo=magento&logoColor=white" alt="Magento / Adobe Commerce" />
 </p>
-
 ## GitHub Statistics
 
 <p align="center">

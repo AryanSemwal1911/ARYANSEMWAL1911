@@ -67,42 +67,56 @@ Currently working as a **Web Designer at Sparsh Media**, where I work with Magen
 <hr />
 
 <h2 align="center">✦ FEATURED WORK</h2>
+<p align="center"><sub>AN E-COMMERCE EXPERIENCE FOR HANDMADE CLAY CHARMS</sub></p>
 
-<p align="center"><strong>CLAY CHARM HUB</strong></p>
-<p align="center"><sub>A simple, customer-friendly e-commerce experience for discovering handmade clay charms.</sub></p>
+### 🏺 Clay Charm Hub
+
+**E-commerce Website** · **Web**
+
+Clay Charm Hub is an e-commerce platform designed for discovering and shopping for creative handmade clay charms. It focuses on a smooth, user-friendly shopping experience with intuitive product browsing and a streamlined checkout journey.
+
+The platform includes product listings, shopping cart functionality, Supabase-powered customer reviews, and automated WhatsApp ordering.
 
 <p align="center">
-  <a href="https://claycharm.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-Explore%20Store-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Visit Clay Charm Hub" />
-  </a>
   <a href="https://github.com/ARYANSemwal1911/claycharmhub">
-    <img src="https://img.shields.io/badge/SOURCE%20CODE-GitHub-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc" alt="Clay Charm Hub source code" />
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&cache_seconds=1800"
+      width="100%"
+      alt="ClayCharm repository"
+    />
   </a>
 </p>
 
-Clay Charm Hub is an e-commerce website built to make browsing and ordering handmade clay charms straightforward. It brings product discovery, customer reviews, and WhatsApp ordering together in one focused shopping experience.
-
 <table>
   <tr>
-    <td align="center" width="33%">
-      <strong>BUILT WITH</strong><br />
-      HTML · CSS
-    </td>
-    <td align="center" width="33%">
-      <strong>DATABASE</strong><br />
-      Supabase
-    </td>
-    <td align="center" width="33%">
-      <strong>DEPLOYMENT</strong><br />
-      Vercel
-    </td>
+    <td><strong>Project</strong></td>
+    <td>Clay Charm Hub</td>
+    <td><strong>Category</strong></td>
+    <td>E-commerce Website</td>
+  </tr>
+  <tr>
+    <td><strong>Design &amp; Tools</strong></td>
+    <td>Figma, WordPress, Elementor, Magento</td>
+    <td><strong>Platform</strong></td>
+    <td>Web</td>
+  </tr>
+  <tr>
+    <td><strong>Deployment</strong></td>
+    <td colspan="3">Vercel</td>
   </tr>
 </table>
 
-**Key features**
-- Product browsing and listings
-- Shopping cart and WhatsApp ordering
-- Customer reviews powered by Supabase
+<p align="center">
+  <a href="https://claycharm.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-Visit%20Project-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Visit Live Website" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ARYANSemwal1911/claycharmhub">
+    <img src="https://img.shields.io/badge/GITHUB%20REPOSITORY-View%20Code-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc" alt="View GitHub Repository" />
+  </a>
+</p>
+
+<hr />
 
 <h2 align="center">✦ MY PROJECTS</h2>
 <p align="center"><sub>DESIGN &amp; DIGITAL EXPERIENCES</sub></p>

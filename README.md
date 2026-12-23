@@ -28,27 +28,41 @@
 
 ## Who I Am
 
-I'm Aryan, a UI/UX Designer focused on creating clean interfaces, responsive websites and modern digital experiences.
+I'm a UI/UX Designer and Web Designer focused on creating intuitive digital experiences, clean interfaces, and responsive websites.
 
-Currently working at **Sparsh Media as a Web Designer**, contributing to website design and development.
+Currently working as a **Web Designer at Sparsh Media**, where I work with Magento (Adobe Commerce), WooCommerce, WordPress, and website customization.
 
-## My Stack
+## Tools & Skills
 
-### Design Tools
+### Design & Creative Tools
 - Figma
+- Canva
+- Magnific AI
 - Adobe Illustrator
 - Adobe Photoshop
 
-### Website & CMS
+### Web Design & Development
+- Webflow
 - WordPress
 - Elementor
-- Webflow
-- Magento
+- Visual Studio Code
+- HTML & CSS (Basic)
 
-### Frontend Development
-- HTML
-- CSS
-- JavaScript
+### E-Commerce Platforms
+- Magento (Adobe Commerce)
+- WooCommerce
+
+### UI/UX & E-Commerce Skills
+- UI Design
+- UX Design
+- Wireframing
+- Prototyping
+- Responsive Design
+- E-Commerce Management
+- Product Listing & Creation
+- Product Catalog Management
+- Category & Inventory Management
+- Product Configuration Management
 
 ## Featured Project
 

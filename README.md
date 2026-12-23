@@ -64,7 +64,10 @@ Currently working as a **Web Designer at Sparsh Media**, where I work with Magen
 - Category & Inventory Management
 - Product Configuration Management
 
-## Featured Project
+<hr />
+
+<h2 align="center">✦ FEATURED PROJECT</h2>
+<p align="center"><sub>SELECTED WORK · CLAY CHARM HUB</sub></p>
 
 ### 🏺 ClayCharm
 
@@ -109,9 +112,11 @@ The platform includes product listings, shopping cart functionality, Supabase-po
   <a href="https://github.com/ARYANSemwal1911/claycharmhub"><strong>GitHub Repository ↗</strong></a>
 </p>
 
----
+<hr />
 
-## My Projects
+<h2 align="center">✦ MY PROJECTS</h2>
+<p align="center"><sub>DESIGN &amp; DIGITAL EXPERIENCES</sub></p>
+
 
 <table>
   <tr>

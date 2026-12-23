@@ -12,7 +12,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Designing+clean+and+modern+interfaces;Building+responsive+web+experiences;Working+as+a+Web+Designer+at+Sparsh+Media;Figma+%7C+WordPress+%7C+Elementor+%7C+Webflow;HTML+%7C+CSS+%7C+JavaScript"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2200&pause=700&color=7DD3FC&center=true&vCenter=true&width=900&lines=Figma;Canva;Magnific%20AI;Webflow;WordPress;Elementor;WooCommerce;Magento%20%28Adobe%20Commerce%29;Visual%20Studio%20Code;Adobe%20Illustrator;Adobe%20Photoshop;UI%20Design;UX%20Design;Wireframing;Web%20Design;Prototyping;Responsive%20Design;E-Commerce%20Management;Product%20Listing%20%26%20Creation;Product%20Catalog%20Management;Category%20%26%20Inventory%20Management;Product%20Configuration%20Management"
     alt="Typing introduction"
   />
 </p>

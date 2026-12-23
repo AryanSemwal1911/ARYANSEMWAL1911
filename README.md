@@ -175,16 +175,25 @@ The platform includes product listings, shopping cart functionality, Supabase-po
 
 ## Tech Stack
 
-### Design
+### Design & Creative
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop" alt="Figma, Illustrator and Photoshop" />
+  <img src="https://skillicons.dev/icons?i=figma,canva,illustrator,photoshop" alt="Figma, Canva, Illustrator and Photoshop" />
+  <img src="https://img.shields.io/badge/Magnific_AI-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Magnific AI" />
 </p>
 
-### Web & Frontend
+### Web Design & Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress,webflow" alt="HTML, CSS, JavaScript, WordPress and Webflow" />
+  <img src="https://skillicons.dev/icons?i=vscode,html,css,wordpress,webflow" alt="Visual Studio Code, HTML, CSS, WordPress and Webflow" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+</p>
+
+### E-Commerce Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/Magento_%2F_Adobe_Commerce-EE672F?style=for-the-badge&logo=magento&logoColor=white" alt="Magento / Adobe Commerce" />
 </p>
 
 ## GitHub Statistics

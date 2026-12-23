@@ -55,7 +55,9 @@ Currently working at **Sparsh Media as a Web Designer**, contributing to website
 
 ### 🏺 ClayCharm
 
-An e-commerce website designed for selling handmade clay charms, combining an engaging product experience with a clean and modern shopping interface.
+Clay Charm Hub is an e-commerce platform designed for discovering and shopping for creative handmade clay charms. It focuses on a smooth, user-friendly shopping experience with intuitive product browsing and a streamlined checkout journey.
+
+The platform includes product listings, shopping cart functionality, Supabase-powered customer reviews, and automated WhatsApp ordering.
 
 <p align="center">
   

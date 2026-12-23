@@ -4,7 +4,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&text=Aryan%20Semval&fontAlign=50&fontAlignY=40&desc=WEB%20DESIGNER%20%7C%20SPARSH%20MEDIA&descAlign=50&descAlignY=70&animation=twinkling&color=0:7dd3fc,100:38bdf8&reversal=true"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Aryan%20Semval&fontAlign=50&fontAlignY=42&desc=WEB%20DESIGNER%20%7C%20SPARSH%20MEDIA&descAlign=50&descAlignY=72&animation=twinkling&color=0:7dd3fc,100:38bdf8&reversal=true"
     width="100%"
     alt="Aryan Semval"
   />

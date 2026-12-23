@@ -87,12 +87,36 @@ The platform includes product listings, shopping cart functionality, Supabase-po
   </a>
 </p>
 
-| **Project** | Clay Charm Hub |
-|:--|:--|
-| **Category** | E-commerce Website |
-| **Built With** | HTML, CSS |
-| **Database** | Supabase |
-| **Deployment** | Vercel |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">DETAIL</th>
+      <th align="left">INFORMATION</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Project</strong></td>
+      <td>Clay Charm Hub</td>
+    </tr>
+    <tr>
+      <td><strong>Category</strong></td>
+      <td>E-commerce Website</td>
+    </tr>
+    <tr>
+      <td><strong>Built With</strong></td>
+      <td>HTML · CSS</td>
+    </tr>
+    <tr>
+      <td><strong>Database</strong></td>
+      <td>Supabase</td>
+    </tr>
+    <tr>
+      <td><strong>Deployment</strong></td>
+      <td>Vercel</td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <a href="https://claycharm.vercel.app/">

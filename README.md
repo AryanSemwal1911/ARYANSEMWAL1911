@@ -1,10 +1,10 @@
 # Hi, I'm Aryan Semval 👋
 
-### UI/UX Designer · Web Designer
+### Web Designer · Sparsh Media
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Aryan%20Semval&fontAlign=50&fontAlignY=35&desc=UI%2FUX%20Designer%20%7C%20Web%20Designer&descAlign=50&descAlignY=55&animation=twinkling&color=0:7dd3fc,100:38bdf8"
+    src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Aryan%20Semval&fontAlign=50&fontAlignY=35&desc=WEB%20DESIGNER%20%7C%20SPARSH%20MEDIA&descAlign=50&descAlignY=68&animation=twinkling&color=0:7dd3fc,100:38bdf8"
     width="100%"
     alt="Aryan Semval"
   />

@@ -66,10 +66,10 @@ Currently working as a **Web Designer at Sparsh Media**, where I work with Magen
 
 <hr />
 
-<h2 align="center">✦ FEATURED PROJECT</h2>
-<p align="center"><sub>SELECTED WORK · CLAY CHARM HUB</sub></p>
+<h2 align="center">✦ FEATURED WORK</h2>
+<p align="center"><sub>AN E-COMMERCE EXPERIENCE FOR HANDMADE CLAY CHARMS</sub></p>
 
-### 🏺 ClayCharm
+### 🏺 Clay Charm Hub
 
 **E-commerce Website** · **Web**
 
@@ -90,7 +90,7 @@ The platform includes product listings, shopping cart functionality, Supabase-po
 <table>
   <tr>
     <td><strong>Project</strong></td>
-    <td>ClayCharm</td>
+    <td>Clay Charm Hub</td>
     <td><strong>Category</strong></td>
     <td>E-commerce Website</td>
   </tr>
@@ -107,9 +107,13 @@ The platform includes product listings, shopping cart functionality, Supabase-po
 </table>
 
 <p align="center">
-  <a href="https://claycharm.vercel.app/"><strong>Live Website ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/ARYANSemwal1911/claycharmhub"><strong>GitHub Repository ↗</strong></a>
+  <a href="https://claycharm.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-Visit%20Project-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Visit Live Website" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ARYANSemwal1911/claycharmhub">
+    <img src="https://img.shields.io/badge/GITHUB%20REPOSITORY-View%20Code-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc" alt="View GitHub Repository" />
+  </a>
 </p>
 
 <hr />

@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AryanSemwal1911">
+  <a href="https://github.com/ARYANSemwal1911">
     <img src="https://img.shields.io/badge/PROFILE%20VIEWS-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc" alt="Profile views" />
   </a>
-  <a href="https://github.com/AryanSemwal1911?tab=followers">
-    <img src="https://img.shields.io/github/followers/AryanSemwal1911?style=for-the-badge&color=7dd3fc&labelColor=0f172a&label=FOLLOWERS" alt="Followers" />
+  <a href="https://github.com/ARYANSemwal1911?tab=followers">
+    <img src="https://img.shields.io/github/followers/ARYANSemwal1911?style=for-the-badge&color=7dd3fc&labelColor=0f172a&label=FOLLOWERS" alt="Followers" />
   </a>
   <img src="https://img.shields.io/badge/WORKING%20AT-Sparsh%20Media-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Working at Sparsh Media" />
 </p>
@@ -55,30 +55,32 @@ Currently working at **Sparsh Media as a Web Designer**, contributing to website
 
 ### 🏺 ClayCharm
 
-An e-commerce platform for handmade clay charms, featuring product listings, Supabase-powered customer reviews, shopping cart functionality, and automated WhatsApp ordering.
+An e-commerce website designed for selling handmade clay charms, combining an engaging product experience with a clean and modern shopping interface.
 
 <p align="center">
-  <a href="https://github.com/AryanSemwal1911/claycharmhub">
+  
+  <a href="https://github.com/ARYANSemwal1911/claycharmhub">
     <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=AryanSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&cache_seconds=1"
+      src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc"
       width="100%"
-      alt="ClayCharmHub repository card"
+      alt="ClayCharm repository"
     />
   </a>
+  
 </p>
 
 | Detail | Information |
 | --- | --- |
 | Project | ClayCharm |
 | Category | E-commerce Website |
-| Features | Product listings, Supabase reviews, cart and WhatsApp ordering |
+| Design & Tools | Figma, WordPress, Elementor, Magento |
 | Platform | Web |
 | Deployment | Vercel |
 
 <p align="center">
   <a href="https://claycharm.vercel.app/">Live Website</a>
   ·
-  <a href="https://github.com/AryanSemwal1911/claycharmhub">GitHub Repository</a>
+  <a href="https://github.com/ARYANSemwal1911/claycharmhub">GitHub Repository</a>
 </p>
 
 ## My Projects
@@ -157,7 +159,7 @@ A modern Pickleball app for discovering tournaments, following the latest news a
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AryanSemwal1911&show_icons=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api?username=ARYANSemwal1911&show_icons=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&hide_border=false"
     width="100%"
     alt="GitHub statistics"
   />
@@ -165,7 +167,7 @@ A modern Pickleball app for discovering tournaments, following the latest news a
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=AryanSemwal1911&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=7dd3fc&dates=7dd3fc"
+    src="https://streak-stats.demolab.com?user=ARYANSemwal1911&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=7dd3fc&dates=7dd3fc"
     width="100%"
     alt="GitHub contribution streak"
   />
@@ -180,9 +182,9 @@ A modern Pickleball app for discovering tournaments, following the latest news a
       alt="LinkedIn"
     />
   </a>
-  <a href="https://github.com/AryanSemwal1911">
+  <a href="https://github.com/ARYANSemwal1911">
     <img
-      src="https://img.shields.io/badge/GitHub-AryanSemwal1911-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a"
+      src="https://img.shields.io/badge/GitHub-ARYANSemwal1911-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a"
       alt="GitHub"
     />
   </a>

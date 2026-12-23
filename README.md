@@ -18,13 +18,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ARYANSemwal1911">
-    <img src="https://img.shields.io/badge/PROFILE%20VIEWS-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=7dd3fc" alt="Profile views" />
+  <a href="https://aryan-uiux-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VIEW%20WEBSITE-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Portfolio" />
   </a>
-  <a href="https://github.com/ARYANSemwal1911?tab=followers">
-    <img src="https://img.shields.io/github/followers/ARYANSemwal1911?style=for-the-badge&color=7dd3fc&labelColor=0f172a&label=FOLLOWERS" alt="Followers" />
+  <a href="https://www.linkedin.com/in/aryan-semval-07275943a/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-7dd3fc?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/WORKING%20AT-Sparsh%20Media-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Working at Sparsh Media" />
 </p>
 
 ## Who I Am

@@ -58,7 +58,15 @@ Currently working at **Sparsh Media as a Web Designer**, contributing to website
 An e-commerce website designed for selling handmade clay charms, combining an engaging product experience with a clean and modern shopping interface.
 
 <p align="center">
-  
+  **Clay Charm Hub**
+
+Clay Charm Hub is an e-commerce platform designed for discovering and shopping for creative handmade clay charms. The project focuses on delivering a smooth and user-friendly shopping experience, with an intuitive interface, organized product browsing, and a streamlined checkout journey.
+
+The platform includes essential e-commerce features such as product listings, shopping cart, user login, and checkout, bringing the complete shopping experience together in one place.
+
+**Role:** UI/UX Design & Web Development  
+**Category:** E-commerce  
+**Focus:** User Experience, Interface Design, Online Shopping
   <a href="https://github.com/ARYANSemwal1911/claycharmhub">
     <img
       src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc"

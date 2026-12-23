@@ -68,12 +68,13 @@ Currently working as a **Web Designer at Sparsh Media**, where I work with Magen
 
 ### 🏺 ClayCharm
 
+**E-commerce Website** · **Web**
+
 Clay Charm Hub is an e-commerce platform designed for discovering and shopping for creative handmade clay charms. It focuses on a smooth, user-friendly shopping experience with intuitive product browsing and a streamlined checkout journey.
 
 The platform includes product listings, shopping cart functionality, Supabase-powered customer reviews, and automated WhatsApp ordering.
 
 <p align="center">
-  
   <a href="https://github.com/ARYANSemwal1911/claycharmhub">
     <img
       src="https://github-readme-stats.vercel.app/api/pin/?username=ARYANSemwal1911&repo=claycharmhub&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc&cache_seconds=1800"
@@ -81,80 +82,87 @@ The platform includes product listings, shopping cart functionality, Supabase-po
       alt="ClayCharm repository"
     />
   </a>
-  
 </p>
 
-| Detail | Information |
-| --- | --- |
-| Project | ClayCharm |
-| Category | E-commerce Website |
-| Design & Tools | Figma, WordPress, Elementor, Magento |
-| Platform | Web |
-| Deployment | Vercel |
+<table>
+  <tr>
+    <td><strong>Project</strong></td>
+    <td>ClayCharm</td>
+    <td><strong>Category</strong></td>
+    <td>E-commerce Website</td>
+  </tr>
+  <tr>
+    <td><strong>Design &amp; Tools</strong></td>
+    <td>Figma, WordPress, Elementor, Magento</td>
+    <td><strong>Platform</strong></td>
+    <td>Web</td>
+  </tr>
+  <tr>
+    <td><strong>Deployment</strong></td>
+    <td colspan="3">Vercel</td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://claycharm.vercel.app/">Live Website</a>
-  ·
-  <a href="https://github.com/ARYANSemwal1911/claycharmhub">GitHub Repository</a>
+  <a href="https://claycharm.vercel.app/"><strong>Live Website ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/ARYANSemwal1911/claycharmhub"><strong>GitHub Repository ↗</strong></a>
 </p>
+
+---
 
 ## My Projects
 
-### 1. SideQuest
-
-**Figma · Mobile App · In Progress**
-
-SideQuest makes discovering nearby experiences easy, turning free time into spontaneous adventures.
-
-<p align="center">
-  <img src="./images/sidequest.webp" width="100%" alt="SideQuest project" />
-</p>
-
-<p align="center">
-  <a href="https://www.figma.com/design/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4540-503&t=bkJisn1E3KUhdqKN-1">View Figma Design</a>
-</p>
-
-### 2. Espira Cafe
-
-**Figma · Beverage App**
-
-An interactive coffee customization experience where users create their perfect brew by choosing cups, coffee, milk and ice.
-
-<p align="center">
-  <img src="./images/espira.webp" width="100%" alt="Espira Cafe project" />
-</p>
-
-<p align="center">
-  <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4357-75&t=zBEKm91vkHDT1Bfb-1">View Prototype</a>
-</p>
-
-### 3. Alpine
-
-**Figma · E-commerce Website**
-
-A modern e-commerce website focused on premium products, clear navigation and a refined shopping journey.
-
-<p align="center">
-  <img src="./images/alpine.png" width="100%" alt="Alpine project" />
-</p>
-
-<p align="center">
-  <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3419-15244&t=x78UUPTCSDtdY6os-1">View Prototype</a>
-</p>
-
-### 4. Pickle Me
-
-**Figma · Sports App**
-
-A modern Pickleball app for discovering tournaments, following the latest news and exploring matches and results in one place.
-
-<p align="center">
-  <img src="./images/pickle.webp" width="100%" alt="Pickle Me project" />
-</p>
-
-<p align="center">
-  <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3793-3325&t=x78UUPTCSDtdY6os-1">View Prototype</a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SideQuest</h3>
+      <p><strong>Figma</strong> · Mobile App · <em>In Progress</em></p>
+      <p>SideQuest makes discovering nearby experiences easy, turning free time into spontaneous adventures.</p>
+      <p align="center">
+        <img src="./images/sidequest.webp" width="100%" alt="SideQuest project" />
+      </p>
+      <p align="center">
+        <a href="https://www.figma.com/design/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4540-503&t=bkJisn1E3KUhdqKN-1">View Figma Design</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Espira Cafe</h3>
+      <p><strong>Figma</strong> · Beverage App</p>
+      <p>An interactive coffee customization experience where users create their perfect brew by choosing cups, coffee, milk and ice.</p>
+      <p align="center">
+        <img src="./images/espira.webp" width="100%" alt="Espira Cafe project" />
+      </p>
+      <p align="center">
+        <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=4357-75&t=zBEKm91vkHDT1Bfb-1">View Prototype</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Alpine</h3>
+      <p><strong>Figma</strong> · E-commerce Website</p>
+      <p>A modern e-commerce website focused on premium products, clear navigation and a refined shopping journey.</p>
+      <p align="center">
+        <img src="./images/alpine.png" width="100%" alt="Alpine project" />
+      </p>
+      <p align="center">
+        <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3419-15244&t=x78UUPTCSDtdY6os-1">View Prototype</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Pickle Me</h3>
+      <p><strong>Figma</strong> · Sports App</p>
+      <p>A modern Pickleball app for discovering tournaments, following the latest news and exploring matches and results in one place.</p>
+      <p align="center">
+        <img src="./images/pickle.webp" width="100%" alt="Pickle Me project" />
+      </p>
+      <p align="center">
+        <a href="https://www.figma.com/proto/mNQzHJDImi9YEKN412ODrl/Aryan-Semwal?node-id=3793-3325&t=x78UUPTCSDtdY6os-1">View Prototype</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Tech Stack
 

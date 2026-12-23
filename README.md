@@ -87,35 +87,30 @@ The platform includes product listings, shopping cart functionality, Supabase-po
   </a>
 </p>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left">DETAIL</th>
-      <th align="left">INFORMATION</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Project</strong></td>
-      <td>Clay Charm Hub</td>
-    </tr>
-    <tr>
-      <td><strong>Category</strong></td>
-      <td>E-commerce Website</td>
-    </tr>
-    <tr>
-      <td><strong>Built With</strong></td>
-      <td>HTML · CSS</td>
-    </tr>
-    <tr>
-      <td><strong>Database</strong></td>
-      <td>Supabase</td>
-    </tr>
-    <tr>
-      <td><strong>Deployment</strong></td>
-      <td>Vercel</td>
-    </tr>
-  </tbody>
+<table align="center" width="100%">
+  <tr>
+    <th colspan="2" align="left">PROJECT DETAILS</th>
+  </tr>
+  <tr>
+    <td width="32%"><strong>Project</strong></td>
+    <td>Clay Charm Hub</td>
+  </tr>
+  <tr>
+    <td><strong>Category</strong></td>
+    <td>E-commerce Website</td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>HTML · CSS</td>
+  </tr>
+  <tr>
+    <td><strong>Database</strong></td>
+    <td>Supabase</td>
+  </tr>
+  <tr>
+    <td><strong>Hosting &amp; Deployment</strong></td>
+    <td>Vercel</td>
+  </tr>
 </table>
 
 <p align="center">
